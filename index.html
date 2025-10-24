@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Falling Treasures</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-header">
+        <h1>🎁 Catch the Falling Treasures 🎁</h1>
+        <button class="mode-toggle" id="modeToggle">Boy Mode 🚹</button>
+    </div>
+    
+    <div class="game-container">
+        <div class="game-ui">
+            <div>Score: <span id="score">0</span></div>
+            <div>Lives: <span id="lives">3</span> ❤️</div>
+            <div>Time: <span id="time">60</span>s</div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="game-over" id="gameOver">
+            <h2>Game Over! 🎮</h2>
+            <div class="treasures">Final Score: <span id="finalScore">0</span> 🎁</div>
+            <button class="start-btn" onclick="startGame()">Play Again! 🎯</button>
+        </div>
+    </div>
+    
+    <div class="controls">
+        <p>Use <strong>← →</strong> arrow keys or <strong>click and drag</strong> to move</p>
+        <button class="start-btn" onclick="startGame()">Start Game! 🎮</button>
+    </div>
+
+    <!-- Floating decorations -->
+    <div class="floating" style="top: 10%; left: 5%;">🌸</div>
+    <div class="floating" style="top: 15%; right: 8%;">🐰</div>
+    <div class="floating" style="bottom: 20%; left: 7%;">⭐</div>
+    <div class="floating" style="bottom: 15%; right: 5%;">🐱</div>
+
+    <script src="game.js"></script>
+</body>
+</html>
